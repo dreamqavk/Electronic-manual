@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание загрузочной флешки - Электронное пособие macOS</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <img class="icons-main" src="../images/mobile-book_10278086.png" alt="macOS">
+                <div>
+                    <h1>Электронное пособие</h1>
+                    <p>Пошаговое руководство по установке операционной системы macOS</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        <aside class="sidebar">
+            <h3>
+                <img class="icons" src="../images/write_15294345.png" alt="Содержание">
+                Содержание
+            </h3>
+            <ul class="chapter-list">
+                <li>
+                    <a href="../index.html">
+                        <img class="icons" src="../images/script_9934221.png" alt="Введение">
+                        <span>Введение</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="preparation.html">
+                        <img class="icons" src="../images/presentation_7627061.png" alt="Подготовка">
+                        <span>Подготовка к установке</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="create-usb.html" class="active">
+                        <img class="icons" src="../images/usb_17641304.png" alt="USB">
+                        <span>Создание загрузочной флешки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="installation.html">
+                        <img class="icons" src="../images/rocket_2896832.png" alt="Установка">
+                        <span>Процесс установки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="first-setup.html">
+                        <img class="icons" src="../images/gear_13751829.png" alt="Настройка">
+                        <span>Первоначальная настройка</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="../tests/final-test.html">
+                        <img class="icons" src="../images/test_4539229.png" alt="Тест">
+                        <span>Итоговый тест</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="progress-block">
+                <h4>Ваш прогресс</h4>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                </div>
+                <span id="progressText">0/5 глав</span>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h2> <img class="icons" src="../images/save_346711.png" alt="Дискета"> Глава 2: Создание загрузочной флешки</h2>
+            
+            <div class="tip">
+                <strong> <img class="icons" src="../images/lights-on_9325834.png" alt="Лампочка"> Важно!</strong>
+                Для создания загрузочной флешки вам потребуется:
+                <ul style="margin-top: 10px;">
+                    <li>Флешка объемом от 16 ГБ</li>
+                    <li>Образ macOS из App Store</li>
+                    <li>Стабильное интернет-соединение</li>
+                </ul>
+            </div>
+
+            <h3>2.1 Скачивание macOS</h3>
+            <p>Первым делом необходимо скачать установщик macOS из Mac App Store. Зайдите в App Store, найдите нужную версию macOS и нажмите "Скачать". Установщик автоматически сохранится в папку "Программы".</p>
+
+            <h3>2.2 Подготовка флешки</h3>
+            <p>Вставьте флешку в компьютер и откройте Дисковую утилиту. Выберите вашу флешку в левой панели и нажмите "Стереть". Назовите ее "MyVolume" и выберите формат "Mac OS Extended (журналируемый)".</p>
+
+            <h3>2.3 Создание загрузочной флешки через терминал</h3>
+            <p>Откройте Терминал и введите следующую команду (в зависимости от вашей версии macOS):</p>
+
+            <div class="checklist" style="background: #1e1e2e; color: #fff;">
+                <code style="color: #fff; font-family: monospace; font-size: 1.1em;">
+                    sudo /Applications/Install\ macOS\ Ventura.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume
+                </code>
+            </div>
+
+            <p>Введите пароль администратора и подтвердите действие. Процесс может занять 10-20 минут.</p>
+
+            <div class="checklist">
+                <h4> <img class="icons" src="../images/checkbox_1168732.png" alt="Галочка"> Чек-лист создания флешки</h4>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="2"> Я скачал установщик macOS из App Store
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="2"> Я отформатировал флешку в Дисковой утилите
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="2"> Я выполнил команду в Терминале
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="2"> Процесс создания завершился успешно
+                </label>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Время создания</h4>
+                    <p>Обычно занимает 15-20 минут в зависимости от скорости флешки</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-hdd"></i>
+                    <h4>Объем флешки</h4>
+                    <p>Рекомендуется использовать флешку от 16 ГБ</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Проверка</h4>
+                    <p>После создания проверьте, что флешка загружается</p>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="preparation.html" class="btn btn-secondary">← Назад: Подготовка</a>
+                <a href="installation.html" class="btn">Далее: Установка →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Курсовой проект | Электронное пособие по установке macOS</p>
+        </div>
+    </footer>
+
+    <script src="../js/progress.js"></script>
+</body>
+</html>

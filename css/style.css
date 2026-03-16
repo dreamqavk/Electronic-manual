@@ -1,0 +1,699 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.7;
+    color: #2d3436;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.main-header {
+    background: linear-gradient(120deg, #636369 0%, #444446 50%, #171818 100%);
+    color: white;
+    padding: 40px 0;
+    margin-bottom: 30px;
+    border-bottom: 4px solid #000000;
+    position: relative;
+    overflow: hidden;
+}
+
+.main-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%);
+    animation: shine 3s infinite;
+}
+
+@keyframes shine {
+    0% { transform: translateX(-100%); }
+    20% { transform: translateX(100%); }
+    100% { transform: translateX(100%); }
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icons-main {
+    height: 70px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease;
+}
+
+.icons-main:hover {
+    transform: scale(1.05);
+}
+
+.icons {
+    height: 30px;
+    width: auto;
+    transition: all 0.3s ease;
+}
+
+.main-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8em;
+    margin-bottom: 5px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.main-header p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.2em;
+    font-weight: 300;
+    opacity: 0.95;
+    position: relative;
+}
+
+.main-content {
+    display: flex;
+    gap: 30px;
+    min-height: 600px;
+}
+
+.sidebar {
+    flex: 0 0 300px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 30px 25px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.sidebar h3 {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    color: #1a1a2e;
+    font-size: 1.4em;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.sidebar h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(90deg, #7a7576, #000000);
+    border-radius: 3px;
+}
+
+.chapter-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.chapter-list li {
+    margin-bottom: 8px;
+    border-radius: 12px;
+    transition: all 0.3s;
+}
+
+.chapter-list a {
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+    color: #4a4a4a;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    min-height: 60px;
+    border: 1px solid transparent;
+}
+
+.chapter-list a .icons {
+    margin-top: 0;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.chapter-list a span {
+    flex: 1;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.chapter-list a:hover {
+    background: linear-gradient(90deg, #f0f0f0, #ffffff);
+    color: #000000;
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-color: #2e2e2e;
+}
+
+.chapter-list a:hover .icons {
+    transform: scale(1.1);
+}
+
+.chapter-list a.active {
+    background: linear-gradient(135deg, #a0a0a0, #000000);
+    color: white;
+    font-weight: 500;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.chapter-list a.active .icons {
+    filter: brightness(0) invert(1);
+}
+
+.progress-block {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 2px dashed #ddd;
+}
+
+.progress-block h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: #1a1a2e;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background-color: #e9e9ed;
+    border-radius: 30px;
+    overflow: hidden;
+    margin: 10px 0;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #636369, #171818);
+    border-radius: 30px;
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+#progressText {
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.95em;
+    color: #666;
+    font-weight: 500;
+    display: inline-block;
+    padding: 5px 15px;
+    background: #f0f0f0;
+    border-radius: 30px;
+}
+
+.content {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 45px;
+    border-radius: 32px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.content h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #1a1a2e;
+    margin-bottom: 25px;
+    font-size: 2.4em;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    background: linear-gradient(135deg, #1a1a2e, #636369);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.content h3 {
+    font-family: 'Montserrat', sans-serif;
+    margin: 30px 0 15px 0;
+    color: #16213e;
+    font-size: 1.6em;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+}
+
+.content h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: #0f3460;
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-family: 'Open Sans', sans-serif;
+    margin-bottom: 20px;
+    color: #4a4a4a;
+    font-size: 1.1em;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.content ul, .content ol {
+    margin-left: 25px;
+    margin-bottom: 25px;
+}
+
+.content li {
+    font-family: 'Open Sans', sans-serif;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: #4a4a4a;
+}
+
+.content ul li {
+    position: relative;
+    padding-left: 10px;
+}
+
+.content ul li::marker {
+    color: #636369;
+}
+
+.tip {
+    background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+    border-left: 5px solid #636369;
+    padding: 25px;
+    border-radius: 16px;
+    margin: 30px 0;
+    box-shadow: 0 10px 30px rgba(99, 99, 105, 0.1);
+}
+
+.tip strong {
+    font-family: 'Montserrat', sans-serif;
+    color: #444446;
+    font-size: 1.1em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.tip p, .tip ul, .tip ol {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.checklist {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    padding: 30px;
+    border-radius: 24px;
+    margin: 30px 0;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.checklist h4 {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    color: #1a1a2e;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.checklist label {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    padding: 10px 15px;
+    background: white;
+    border-radius: 12px;
+    transition: all 0.3s;
+    border: 1px solid transparent;
+}
+
+.checklist label:hover {
+    border-color: #636369;
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.checklist input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    accent-color: #636369;
+    border-radius: 6px;
+}
+
+.btn {
+    font-family: 'Montserrat', sans-serif;
+    display: inline-block;
+    background: linear-gradient(135deg, #636369, #444446);
+    color: white;
+    padding: 14px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1em;
+    letter-spacing: 0.5px;
+    box-shadow: 0 10px 20px rgba(99, 99, 105, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(99, 99, 105, 0.4);
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #4a4a4a, #2d3436);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.test-question {
+    background: linear-gradient(135deg, #f8f9fa, #ffffff);
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #e9ecef;
+    transition: all 0.3s;
+}
+
+.test-question:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.test-question p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1a1a2e;
+    font-size: 1.2em;
+}
+
+.test-option {
+    font-family: 'Roboto', sans-serif;
+    display: block;
+    margin-bottom: 12px;
+    padding: 15px 20px;
+    background: white;
+    border-radius: 12px;
+    border: 2px solid #e9ecef;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.test-option:hover {
+    border-color: #636369;
+    background: #f5f5f5;
+    transform: translateX(5px);
+}
+
+.test-option input[type="radio"] {
+    margin-right: 15px;
+    accent-color: #636369;
+    transform: scale(1.1);
+}
+
+.result-box {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 16px;
+    font-weight: 500;
+    text-align: center;
+    display: none;
+    font-size: 1.2em;
+}
+
+.result-box.success {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+    color: #155724;
+    display: block;
+    border: 2px solid #28a745;
+}
+
+.result-box.error {
+    background: linear-gradient(135deg, #f8d7da, #f5c6cb);
+    color: #721c24;
+    display: block;
+    border: 2px solid #dc3545;
+}
+
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+    text-align: center;
+    border: 1px solid #e9ecef;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.feature-card i {
+    font-size: 2.5em;
+    color: #636369;
+    margin-bottom: 15px;
+}
+
+.feature-card h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: #1a1a2e;
+    margin-bottom: 10px;
+    font-size: 1.3em;
+}
+
+.feature-card p {
+    font-family: 'Open Sans', sans-serif;
+    color: #666;
+    font-size: 0.95em;
+    margin: 0;
+}
+
+.alumni-font {
+    font-family: 'Alumni Sans Pinstripe', sans-serif;
+}
+
+.montserrat-font {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.opensans-font {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.raleway-font {
+    font-family: 'Raleway', sans-serif;
+}
+
+.roboto-font {
+    font-family: 'Roboto', sans-serif;
+}
+
+footer {
+    background: linear-gradient(135deg, #444446, #171818);
+    color: #a0a0a0;
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 60px;
+    position: relative;
+    overflow: hidden;
+}
+
+footer p {
+    font-family: 'Raleway', sans-serif;
+    position: relative;
+    z-index: 1;
+    font-size: 1.1em;
+    letter-spacing: 0.5px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.content {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+code, pre {
+    font-family: 'Roboto Mono', monospace;
+    background: #1e1e2e;
+    color: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    overflow-x: auto;
+    display: block;
+    margin: 15px 0;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        position: static;
+        width: 100%;
+    }
+    
+    .main-header h1 {
+        font-size: 2em;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .content {
+        padding: 25px;
+    }
+    
+    .content h2 {
+        font-size: 2em;
+    }
+    
+    .nav-buttons {
+        flex-direction: column;
+    }
+    
+    .btn {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-header h1 {
+        font-size: 1.6em;
+    }
+    
+    .content h2 {
+        font-size: 1.6em;
+    }
+    
+    .content h3 {
+        font-size: 1.3em;
+    }
+    
+    .chapter-list a {
+        padding: 10px 12px;
+        min-height: 50px;
+    }
+    
+    .chapter-list a .icons {
+        height: 24px;
+    }
+    
+    .test-option {
+        padding: 12px;
+    }
+}
+
+.lead {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.2em;
+    font-weight: 300;
+    color: #666;
+}
+
+.text-small {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9em;
+    color: #888;
+}
+
+.quote {
+    font-family: 'Alumni Sans Pinstripe', serif;
+    font-size: 1.8em;
+    line-height: 1.3;
+    font-style: italic;
+    color: #1a1a2e;
+}

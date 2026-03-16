@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Итоговый тест - Электронное пособие macOS</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <img class="icons-main" src="../images/mobile-book_10278086.png" alt="macOS">
+                <div>
+                    <h1>Электронное пособие</h1>
+                    <p>Пошаговое руководство по установке операционной системы macOS</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        <aside class="sidebar">
+            <h3>
+                <img class="icons" src="../images/write_15294345.png" alt="Содержание">
+                Содержание
+            </h3>
+            <ul class="chapter-list">
+                <li>
+                    <a href="../index.html">
+                        <img class="icons" src="../images/script_9934221.png" alt="Введение">
+                        <span>Введение</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="../chapters/preparation.html">
+                        <img class="icons" src="../images/presentation_7627061.png" alt="Подготовка">
+                        <span>Подготовка к установке</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="../chapters/create-usb.html">
+                        <img class="icons" src="../images/usb_17641304.png" alt="USB">
+                        <span>Создание загрузочной флешки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="../chapters/installation.html">
+                        <img class="icons" src="../images/rocket_2896832.png" alt="Установка">
+                        <span>Процесс установки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="../chapters/first-setup.html">
+                        <img class="icons" src="../images/gear_13751829.png" alt="Настройка">
+                        <span>Первоначальная настройка</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="final-test.html" class="active">
+                        <img class="icons" src="../images/test_4539229.png" alt="Тест">
+                        <span>Итоговый тест</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="progress-block">
+                <h4>Ваш прогресс</h4>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                </div>
+                <span id="progressText">0/5 глав</span>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h2> <img class="icons" src="../images/mobile-book_10278086.png" alt="Документ"> Итоговый тест</h2>
+            <p>Проверьте свои знания, ответив на вопросы. Выберите один правильный вариант.</p>
+
+            <form id="testForm">
+                <div class="test-question">
+                    <p>1. Какой формат диска рекомендуется выбрать в Дисковой утилите для установки macOS?</p>
+                    <label class="test-option">
+                        <input type="radio" name="q1" value="wrong"> NTFS
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q1" value="wrong"> FAT32
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q1" value="right"> APFS или Mac OS Extended (журналируемый)
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q1" value="wrong"> exFAT
+                    </label>
+                </div>
+
+                <div class="test-question">
+                    <p>2. Для чего нужно создавать резервную копию (бэкап) перед установкой?</p>
+                    <label class="test-option">
+                        <input type="radio" name="q2" value="wrong"> Чтобы ускорить установку
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q2" value="right"> Чтобы сохранить личные данные, так как диск будет отформатирован
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q2" value="wrong"> Это необязательно, данные сохранятся сами
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q2" value="wrong"> Чтобы активировать лицензию
+                    </label>
+                </div>
+
+                <div class="test-question">
+                    <p>3. Какая комбинация клавиш используется для загрузки с загрузочной флешки на компьютерах Mac?</p>
+                    <label class="test-option">
+                        <input type="radio" name="q3" value="wrong"> Ctrl+R
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q3" value="wrong"> Shift+Option
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q3" value="right"> Option (Alt) при включении
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q3" value="wrong"> Cmd+S
+                    </label>
+                </div>
+
+                <div class="test-question">
+                    <p>4. Какая программа используется для создания загрузочной флешки с macOS?</p>
+                    <label class="test-option">
+                        <input type="radio" name="q4" value="right"> Terminal (команда createinstallmedia)
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q4" value="wrong"> Boot Camp Assistant
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q4" value="wrong"> App Store
+                    </label>
+                    <label class="test-option">
+                        <input type="radio" name="q4" value="wrong"> Time Machine
+                    </label>
+                </div>
+            </form>
+
+            <button class="btn" onclick="checkTest()">Проверить результаты</button>
+
+            <div id="testResult" class="result-box"></div>
+
+            <div class="nav-buttons">
+                <a href="../chapters/first-setup.html" class="btn btn-secondary">← К последней главе</a>
+                <a href="../index.html" class="btn btn-secondary">На главную</a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Курсовой проект | Электронное пособие по установке macOS</p>
+        </div>
+    </footer>
+
+    <script src="../js/progress.js"></script>
+    <script>
+        function checkTest() {
+            let score = 0;
+            const total = 4;
+            
+            const q1 = document.querySelector('input[name="q1"]:checked');
+            if (q1 && q1.value === 'right') score++;
+        
+            const q2 = document.querySelector('input[name="q2"]:checked');
+            if (q2 && q2.value === 'right') score++;
+            
+            const q3 = document.querySelector('input[name="q3"]:checked');
+            if (q3 && q3.value === 'right') score++;
+            
+            const q4 = document.querySelector('input[name="q4"]:checked');
+            if (q4 && q4.value === 'right') score++;
+            
+            const resultBox = document.getElementById('testResult');
+            const percentage = (score / total) * 100;
+            
+            let message = '';
+            if (percentage >= 75) {
+                resultBox.className = 'result-box success';
+                message = `Отлично! Вы ответили правильно на ${score} из ${total} вопросов. Вы готовы к установке macOS!`;
+            } else {
+                resultBox.className = 'result-box error';
+                message = `Вам стоит повторить материал. Правильных ответов: ${score} из ${total}. Пройдите главы еще раз.`;
+            }
+            
+            resultBox.textContent = message;
+            
+            resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+</html>

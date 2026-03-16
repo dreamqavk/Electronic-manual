@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронное пособие: Установка macOS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <img class="icons-main" src="images/mobile-book_10278086.png" alt="macOS">
+                <div>
+                    <h1>Электронное пособие</h1>
+                    <p>Пошаговое руководство по установке операционной системы macOS</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        <aside class="sidebar">
+            <h3>
+                <img class="icons" src="images/write_15294345.png" alt="Содержание">
+                Содержание
+            </h3>
+            <ul class="chapter-list">
+                <li>
+                    <a href="index.html" class="active">
+                        <img class="icons" src="images/script_9934221.png" alt="Введение">
+                        <span>Введение</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="chapters/preparation.html">
+                        <img class="icons" src="images/presentation_7627061.png" alt="Подготовка">
+                        <span>Подготовка к установке</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="chapters/create-usb.html">
+                        <img class="icons" src="images/usb_17641304.png" alt="USB">
+                        <span>Создание загрузочной флешки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="chapters/installation.html">
+                        <img class="icons" src="images/rocket_2896832.png" alt="Установка">
+                        <span>Процесс установки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="chapters/first-setup.html">
+                        <img class="icons" src="images/gear_13751829.png" alt="Настройка">
+                        <span>Первоначальная настройка</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="tests/final-test.html">
+                        <img class="icons" src="images/test_4539229.png" alt="Тест">
+                        <span>Итоговый тест</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="progress-block">
+                <h4>Ваш прогресс</h4>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                </div>
+                <span id="progressText">0/5 глав</span>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h2>Добро пожаловать в курс!</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h4>Для новичков</h4>
+                    <p>Пошаговые инструкции с иллюстрациями</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Чек-листы</h4>
+                    <p>Отслеживайте свой прогресс</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-question-circle"></i>
+                    <h4>Тестирование</h4>
+                    <p>Проверьте знания перед установкой</p>
+                </div>
+            </div>
+
+            <p>Это электронное пособие создано для того, чтобы помочь вам самостоятельно установить операционную систему macOS на ваш компьютер. Мы пройдем путь от подготовки загрузочной флешки до первого входа в систему.</p>
+            
+            <h3>Что вы узнаете:</h3>
+            <ul>
+                <li><i class="fas fa-check" style="color: #636369; margin-right: 10px;"></i>Как подготовить компьютер и данные</li>
+                <li><i class="fas fa-check" style="color: #636369; margin-right: 10px;"></i>Как создать загрузочную флешку с macOS</li>
+                <li><i class="fas fa-check" style="color: #636369; margin-right: 10px;"></i>Как отформатировать диск и установить систему</li>
+                <li><i class="fas fa-check" style="color: #636369; margin-right: 10px;"></i>Как выполнить первоначальную настройку</li>
+            </ul>
+
+            <div class="tip">
+                <strong><img class="icons" src="images/lights-on_9325834.png" alt="Лампочка"> Совет:</strong> Для лучшего усвоения материала проходите главы по порядку и используйте чек-листы для контроля выполненных действий. Не забывайте отмечать выполненные пункты - это поможет отслеживать прогресс.
+            </div>
+
+            <div style="text-align: center; margin: 40px 0;">
+                <a href="chapters/preparation.html" class="btn">Начать обучение <i class="fas fa-arrow-right" style="margin-left: 10px;"></i></a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Курсовой проект | Электронное пособие по установке macOS</p>
+        </div>
+    </footer>
+
+    <script src="js/progress.js"></script>
+</body>
+</html>

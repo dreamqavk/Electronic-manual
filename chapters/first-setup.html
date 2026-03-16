@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Первоначальная настройка - Электронное пособие macOS</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <img class="icons-main" src="../images/mobile-book_10278086.png" alt="macOS">
+                <div>
+                    <h1>Электронное пособие</h1>
+                    <p>Пошаговое руководство по установке операционной системы macOS</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        <aside class="sidebar">
+            <h3>
+                <img class="icons" src="../images/write_15294345.png" alt="Содержание">
+                Содержание
+            </h3>
+            <ul class="chapter-list">
+                <li>
+                    <a href="../index.html">
+                        <img class="icons" src="../images/script_9934221.png" alt="Введение">
+                        <span>Введение</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="preparation.html">
+                        <img class="icons" src="../images/presentation_7627061.png" alt="Подготовка">
+                        <span>Подготовка к установке</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="create-usb.html">
+                        <img class="icons" src="../images/usb_17641304.png" alt="USB">
+                        <span>Создание загрузочной флешки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="installation.html">
+                        <img class="icons" src="../images/rocket_2896832.png" alt="Установка">
+                        <span>Процесс установки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="first-setup.html" class="active">
+                        <img class="icons" src="../images/gear_13751829.png" alt="Настройка">
+                        <span>Первоначальная настройка</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="../tests/final-test.html">
+                        <img class="icons" src="../images/test_4539229.png" alt="Тест">
+                        <span>Итоговый тест</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="progress-block">
+                <h4>Ваш прогресс</h4>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                </div>
+                <span id="progressText">0/5 глав</span>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h2> <img class="icons" src="../images/rocket_2896832.png" alt="Ракета"> Глава 4: Первоначальная настройка macOS</h2>
+            
+            <div class="tip">
+                <strong> <img class="icons" src="../images/confeti_17782175.png" alt="Конфети"> Поздравляем!</strong> Система установлена. Осталось выполнить несколько шагов для начала работы.
+            </div>
+
+            <h3>4.1 Выбор страны и языка</h3>
+            <p>После перезагрузки вы увидите приветственный экран. Выберите вашу страну и предпочитаемый язык системы.</p>
+
+            <h3>4.2 Подключение к Wi-Fi</h3>
+            <p>Выберите вашу Wi-Fi сеть и введите пароль. Это необходимо для активации системы и настройки iCloud.</p>
+
+            <h3>4.3 Миграция данных</h3>
+            <p>Система предложит перенести данные с другого Mac, Time Machine или ПК. Вы можете выбрать:</p>
+            <ul>
+                <li>Перенести с Mac (из резервной копии Time Machine)</li>
+                <li>Перенести с ПК (Windows)</li>
+                <li>Не переносить информацию (настроить как новый Mac)</li>
+            </ul>
+
+            <h3>4.4 Вход в Apple ID</h3>
+            <p>Введите ваш Apple ID и пароль. Это даст доступ к iCloud, App Store, FaceTime и другим сервисам Apple. Если у вас нет Apple ID, вы можете создать его бесплатно.</p>
+
+            <h3>4.5 Создание учетной записи</h3>
+            <p>Создайте локальную учетную запись на компьютере:</p>
+            <ol>
+                <li>Введите ваше полное имя</li>
+                <li>Придумайте имя учетной записи (обычно автоматически заполняется)</li>
+                <li>Создайте надежный пароль</li>
+                <li>Придумайте подсказку для пароля (на случай, если забудете)</li>
+            </ol>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-lock"></i>
+                    <h4>Безопасность</h4>
+                    <p>Используйте сложный пароль минимум 8 символов</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-cloud"></i>
+                    <h4>iCloud</h4>
+                    <p>Включите связку ключей для синхронизации паролей</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Time Machine</h4>
+                    <p>Настройте автоматическое резервное копирование</p>
+                </div>
+            </div>
+
+            <h3>4.6 Дополнительные настройки</h3>
+            <ul>
+                <li><strong>Установите обновления:</strong> Зайдите в Системные настройки → Обновление ПО</li>
+                <li><strong>Настройте Dock:</strong> Добавьте нужные приложения, уберите лишние</li>
+                <li><strong>Трекпад/мышь:</strong> Настройте чувствительность и жесты</li>
+            </ul>
+
+            <div class="checklist">
+                <h4> <img class="icons" src="../images/checkbox_1168732.png" alt="Галочка"> Чек-лист настройки</h4>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="4"> Я настроил язык и регион
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="4"> Я подключился к Wi-Fi
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="4"> Я вошел в свой Apple ID
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="4"> Я создал локальную учетную запись
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="4"> Я установил все обновления системы
+                </label>
+            </div>
+
+            <div class="tip" style="background: #dbdcdd; border-left-color: #5a5d5f;">
+                <strong>Готово!</strong> Ваш Mac полностью настроен и готов к работе. Теперь вы можете проверить свои знания в итоговом тесте.
+            </div>
+
+            <div class="nav-buttons">
+                <a href="installation.html" class="btn btn-secondary">← Назад: Установка</a>
+                <a href="../tests/final-test.html" class="btn">Пройти итоговый тест →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Курсовой проект | Электронное пособие по установке macOS</p>
+        </div>
+    </footer>
+
+    <script src="../js/progress.js"></script>
+</body>
+</html>

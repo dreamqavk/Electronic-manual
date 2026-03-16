@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Процесс установки - Электронное пособие macOS</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <img class="icons-main" src="../images/mobile-book_10278086.png" alt="macOS">
+                <div>
+                    <h1>Электронное пособие</h1>
+                    <p>Пошаговое руководство по установке операционной системы macOS</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        <aside class="sidebar">
+            <h3>
+                <img class="icons" src="../images/write_15294345.png" alt="Содержание">
+                Содержание
+            </h3>
+            <ul class="chapter-list">
+                <li>
+                    <a href="../index.html">
+                        <img class="icons" src="../images/script_9934221.png" alt="Введение">
+                        <span>Введение</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="preparation.html">
+                        <img class="icons" src="../images/presentation_7627061.png" alt="Подготовка">
+                        <span>Подготовка к установке</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="create-usb.html">
+                        <img class="icons" src="../images/usb_17641304.png" alt="USB">
+                        <span>Создание загрузочной флешки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="installation.html" class="active">
+                        <img class="icons" src="../images/rocket_2896832.png" alt="Установка">
+                        <span>Процесс установки</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="first-setup.html">
+                        <img class="icons" src="../images/gear_13751829.png" alt="Настройка">
+                        <span>Первоначальная настройка</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="../tests/final-test.html">
+                        <img class="icons" src="../images/test_4539229.png" alt="Тест">
+                        <span>Итоговый тест</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="progress-block">
+                <h4>Ваш прогресс</h4>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                </div>
+                <span id="progressText">0/5 глав</span>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h2> <img class="icons" src="../images/gear_13751829.png" alt="Шестерёнка"> Глава 3: Процесс установки macOS</h2>
+            
+            <div class="tip">
+                <strong> <img class="icons" src="../images/timer_4163692.png" alt="Таймер"> Ориентировочное время:</strong> 30-45 минут
+            </div>
+
+            <h3>3.1 Загрузка с флешки</h3>
+            <p>Вставьте загрузочную флешку в компьютер и перезагрузите его. Сразу после звукового сигнала зажмите клавишу <strong>Option (Alt)</strong>. Держите до появления меню выбора загрузочного диска.</p>
+
+            <h3>3.2 Запуск Дисковой утилиты</h3>
+            <p>В появившемся меню выберите "Дисковая утилита". Здесь нам нужно подготовить диск для установки macOS:</p>
+            
+            <ol>
+                <li>Выберите основной диск (обычно это внутренний SSD/HDD)</li>
+                <li>Нажмите "Стереть"</li>
+                <li>Назовите диск "Macintosh HD"</li>
+                <li>Выберите формат: <strong>APFS</strong> (для SSD) или <strong>Mac OS Extended</strong> (для HDD)</li>
+                <li>Нажмите "Стереть" и дождитесь завершения</li>
+            </ol>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-microchip"></i>
+                    <h4>Для SSD</h4>
+                    <p>Используйте APFS - оптимизирован для твердотельных накопителей</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-hard-drive"></i>
+                    <h4>Для HDD</h4>
+                    <p>Используйте Mac OS Extended (журналируемый)</p>
+                </div>
+            </div>
+
+            <h3>3.3 Установка системы</h3>
+            <p>Закройте Дисковую утилиту и выберите "Установить macOS". Далее:</p>
+            
+            <ul>
+                <li>Нажмите "Продолжить"</li>
+                <li>Примите лицензионное соглашение</li>
+                <li>Выберите только что отформатированный диск "Macintosh HD"</li>
+                <li>Нажмите "Установить"</li>
+            </ul>
+
+            <p>Компьютер перезагрузится несколько раз. Не прерывайте процесс и не выключайте питание. На экране будет отображаться прогресс-бар и оставшееся время.</p>
+
+            <div class="checklist">
+                <h4> <img class="icons" src="../images/checkbox_1168732.png" alt="Галочка"> Чек-лист установки</h4>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="3"> Я загрузился с флешки (Option при старте)
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="3"> Я отформатировал диск в Дисковой утилите
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="3"> Я запустил установку macOS
+                </label>
+                <label>
+                    <input type="checkbox" class="chapter-checkbox" data-chapter="3"> Установка завершилась, компьютер перезагрузился
+                </label>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="create-usb.html" class="btn btn-secondary">← Назад: Создание флешки</a>
+                <a href="first-setup.html" class="btn">Далее: Первоначальная настройка →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Курсовой проект | Электронное пособие по установке macOS</p>
+        </div>
+    </footer>
+
+    <script src="../js/progress.js"></script>
+</body>
+</html>
